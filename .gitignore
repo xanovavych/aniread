@@ -1,0 +1,14 @@
+# Next.js build output
+.next/
+
+# Dependencies
+node_modules/
+
+# Environment variables
+.env.local
+
+# Test artifacts
+test-results/
+
+# TypeScript declaration file
+next-env.d.ts
